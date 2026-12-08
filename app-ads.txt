@@ -1,2 +1,2 @@
-# app-ads.txt for NoelQ games.
+# app-ads.txt for Pixel Hush games.
 # Lines from LevelPlay / AdMob are added here once the ad networks are connected.
